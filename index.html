@@ -81,7 +81,7 @@
                         <p class="flex items-center gap-[5px]"><input type="checkbox">Соглашаюсь на обратку персональных данных</p>
                         <p class="flex items-center gap-[5px]"><input type="checkbox">Соглашаюсь на обратку персональных данных</p>
                         <div class="flex flex-col relative">
-                            <div class="flex gap-[150px]">
+                            <div class="flex lg:gap-[150px] gap-[100px]">
                                 <div class="flex flex-col gap-[10px]">
                                     <p class="flex items-center gap-[5px]"><input type="radio">Радио-кнопка 1</p>
                                     <p class="flex items-center gap-[5px]"><input type="radio">Радио-кнопка 2</p>
@@ -103,7 +103,7 @@
 
                 <aside class="flex flex-col gap-[15px]">
                     <h1 class="lg:text-[40px] text-[35px]">выбор из списка</h1>
-                    <div class="flex gap-[100px] items-start lg:flex-row flex-col">
+                    <div class="flex lg:gap-[100px] gap-[10px] items-start lg:flex-row flex-col">
                         <aside class="border-2 border-white rounded-[10px] p-[10px] flex items-center justify-between gap-[200px]">
                             <h1>Lorem ipsun</h1>
                             <select></select>
@@ -124,6 +124,39 @@
                                 </div>
                             </div>
                         </aside>
+                    </div>
+                </aside>
+
+                <aside class="flex lg:flex-row flex-col gap-[10px] justify-around">
+                    <div>
+                        <h1 class="font-bold text-[30px]">неупорядоченный</h1>
+                        <ul class="list-disc pl-5">
+                            <li>Lorem ipsum, dolor smit</li>
+                            <li>Lorem ipsum, dolor smit</li>
+                            <li>Lorem ipsum, dolor smit</li>
+                            <li>Lorem ipsum, dolor smit</li>
+                            <li>Lorem ipsum, dolor smit</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h1 class="font-bold text-[30px]">упорядоченный</h1>
+                        <ol class="list-decimal pl-5">
+                          <li>
+                            Lorem ipsum, dolor smit
+                            <ul class="list-disc pl-5 mt-2">
+                              <li>Lorem ipsum, dolor smit</li>
+                              <li>Lorem ipsum, dolor smit</li>
+                              <li>Lorem ipsum, dolor smit</li>
+                            </ul>
+                          </li>
+                          <li class="mt-4">
+                            Lorem ipsum, dolor smit
+                            <ul class="list-disc pl-5 mt-2">
+                              <li>Lorem ipsum, dolor smit</li>
+                              <li>Lorem ipsum, dolor smit</li>
+                            </ul>
+                          </li>
+                        </ol>
                     </div>
                 </aside>
             </div>
